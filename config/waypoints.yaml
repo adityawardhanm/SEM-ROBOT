@@ -1,0 +1,35 @@
+# waypoints.yaml
+# Six named locations in the TurtleBot3 house simulation, recorded via
+# `ros2 topic echo /amcl_pose` while teleoperating. The (x, y) values are
+# in the map frame and match the WAYPOINTS dict in src/prb.py - keep both
+# in sync. Connections list bidirectional doorway adjacencies based on
+# the actual house layout.
+# github : adityawardhanm
+
+waypoints:
+  top_left_room:
+    x: 5.028
+    y: 1.546
+  top_right_room:
+    x: 5.586
+    y: -2.869
+  center_room:
+    x: -2.587
+    y: 3.259
+  center_storage_room:
+    x: 1.221
+    y: 2.937
+  bottom_left_room:
+    x: -6.281
+    y: 3.329
+  bottom_right_room:
+    x: -6.214
+    y: -1.379
+
+connections:
+  - [bottom_left_room, bottom_right_room]
+  - [bottom_left_room, center_room]
+  - [center_room, top_left_room]
+  - [top_left_room, top_right_room]
+  - [top_left_room, center_storage_room]
+  - [center_room, center_storage_room]

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<package format="3">
+    <name>SEM_ROBOT</name>
+    <version>0.0.1</version>
+    <description>Smart Energy Management Robot using TurtleBot3</description>
+    <maintainer email="adityawardhanm.mishra.2026@mumail.ie.com">Adityawardhan Mishra</maintainer>
+    <license>MIT</license>
+
+    <exec_depend>rclpy</exec_depend>
+    <exec_depend>std_msgs</exec_depend>
+    <exec_depend>geometry_msgs</exec_depend>
+    <exec_depend>nav_msgs</exec_depend>
+    <exec_depend>nav2_msgs</exec_depend>
+    <exec_depend>action_msgs</exec_depend>
+    <exec_depend>plansys2_msgs</exec_depend>
+    <exec_depend>plansys2_executor</exec_depend>
+    <exec_depend>lifecycle_msgs</exec_depend>
+    <exec_depend>python3-pytrees</exec_depend>   
+    <!-- fix the pytrees dependency if it doesnt work by replacing it with "python3-py-tree" -->
+
+    <buildtool_depend>ament_cmake</buildtool_depend>
+    <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+    <test_depend>ament_lint_auto</test_depend>
+    <test_depend>ament_lint_common</test_depend>
+
+    <export>
+        <build_type>ament_cmake</build_type>
+    </export>
+</package>
