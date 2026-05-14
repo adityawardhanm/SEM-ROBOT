@@ -1,0 +1,8 @@
+source;share/SEM_ROBOT/hook/cmake_prefix_path.ps1
+source;share/SEM_ROBOT/hook/cmake_prefix_path.dsv
+source;share/SEM_ROBOT/hook/cmake_prefix_path.sh
+source;share/SEM_ROBOT/local_setup.bash
+source;share/SEM_ROBOT/local_setup.dsv
+source;share/SEM_ROBOT/local_setup.ps1
+source;share/SEM_ROBOT/local_setup.sh
+source;share/SEM_ROBOT/local_setup.zsh

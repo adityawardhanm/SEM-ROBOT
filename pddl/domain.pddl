@@ -1,74 +1,71 @@
 (define (domain SEM)
-    (:requirements :strips :typing)
+    (:requirements :strips :typing :negative-preconditions)
 
     (:types
         robot - object
-        waypoint -object    
+        waypoint - object
     )
 
     (:predicates
         (robot_at ?bot - robot ?loc - waypoint)
         (visited ?loc - waypoint)
-        (connected ?from  - waypoint ?to - waypoint)
-
-        (critical_energy_active)
+        (connected ?from - waypoint ?to - waypoint)
         (critical_energy_at ?loc - waypoint)
-
-        (high_energy_active)
         (high_energy_at ?loc - waypoint)
+        (phase_critical)
+        (phase_high)
+        (phase_normal)
+    )
 
-        (occupied ?loc - waypoint)
-        (light_stat ?loc - waypoint)
+    (:action move
+        :parameters (?bot - robot ?from - waypoint ?to - waypoint)
+        :precondition (and
+            (robot_at ?bot ?from)
+            (connected ?from ?to)
+        )
+        :effect (and
+            (not (robot_at ?bot ?from))
+            (robot_at ?bot ?to)
+        )
     )
 
     (:action visit_critical
-        :parameters (?bot - robot ?from - waypoint ?to - waypoint)
+        :parameters (?bot - robot ?loc - waypoint)
         :precondition (and
-            (robot_at ?bot ?from)
-            (connected ?from ?to)
-            (critical_energy_active)
-            (critical_energy_at ?to)
+            (robot_at ?bot ?loc)
+            (phase_critical)
+            (critical_energy_at ?loc)
         )
         :effect (and
-            (not (robot_at ?bot ?from))
-            (robot_at ?bot ?to)
-            (visited ?to)
-            (not (critical_energy_active))
-            (not (critical_energy_at ?to))
-            )    
+            (visited ?loc)
+            (not (phase_critical))
+            (not (critical_energy_at ?loc))
+            (phase_high)
         )
-    
+    )
+
     (:action visit_high
-        :parameters (?bot - robot ?from - waypoint ?to - waypoint)
+        :parameters (?bot - robot ?loc - waypoint)
         :precondition (and
-            (robot_at ?bot ?from)
-            (connected ?from ?to)
-            (not (critical_energy_active))
-            (high_energy_active)
-            (high_energy_at ?to)
+            (robot_at ?bot ?loc)
+            (phase_high)
+            (high_energy_at ?loc)
         )
         :effect (and
-            (not (robot_at ?bot ?from))
-            (robot_at ?bot ?to)
-            (visited ?to)
-            (not (high_energy_active))
-            (not (high_energy_at ?to))
-            )    
-        )    
+            (visited ?loc)
+            (not (phase_high))
+            (not (high_energy_at ?loc))
+            (phase_normal)
+        )
+    )
 
     (:action visit_waypoint
-        :parameters (?bot - robot ?from -waypoint ?to - waypoint)
+        :parameters (?bot - robot ?loc - waypoint)
         :precondition (and
-            (robot_at ?bot ?from)
-            (connected ?from ?to)
-            (not (critical_energy_active))
-            (not (high_energy_active))
-            (not (visited ?to))
-            )
-        :effect (and
-            (not (robot_at ?bot ?from))
-            (robot_at ?bot ?to)
-            (visited ?to)
-            )
+            (robot_at ?bot ?loc)
+            (phase_normal)
+            (not (visited ?loc))
         )
+        :effect (visited ?loc)
+    )
 )

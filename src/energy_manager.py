@@ -23,14 +23,16 @@ from rclpy.node import Node
 
 import py_trees
 
+# plansys2 Humble API changes:
+#   RemoveProblemPredicate -> AffectNode  (/problem_expert/remove_problem_predicate)
+#   GetPlan.Request now requires domain + problem strings (fetch from experts first)
 from plansys2_msgs.srv import (
-    AddProblemGoal,
-    AddProblemInstance,
-    AddProblemPredicate,
-    ClearProblem,
+    AffectNode,
+    GetDomain,
     GetPlan,
-    RemoveProblemPredicate,
+    GetProblem,
 )
+from plansys2_msgs.msg import Node as PNode, Param
 from std_msgs.msg import Float32
 
 from prb import ProblemSetup, WAYPOINTS, CONNECTIONS
@@ -60,9 +62,13 @@ class EnergyManager(Node):
 
         self._planner = self.create_client(GetPlan, '/planner/get_plan')
         self._remove_predicate = self.create_client(
-            RemoveProblemPredicate, '/problem_expert/remove_problem_predicate')
+            AffectNode, '/problem_expert/remove_problem_predicate')
+        self._get_domain = self.create_client(
+            GetDomain, '/domain_expert/get_domain')
+        self._get_problem = self.create_client(
+            GetProblem, '/problem_expert/get_problem')
 
-        self.get_logger().info('Waiting for /planner/get_plan ...')
+        self.get_logger().info('>>> Waiting for /planner/get_plan ...')
         self._planner.wait_for_service()
 
         # Subscribe to energy cost published by occupancy_simulator
@@ -101,18 +107,59 @@ class EnergyManager(Node):
 
     # ---------------------------------------------------------------  planning
     def _get_plan(self) -> list:
+        # Humble GetPlan requires explicit domain + problem PDDL strings.
+        dom_fut = self._get_domain.call_async(GetDomain.Request())
+        rclpy.spin_until_future_complete(self, dom_fut)
+        dom_resp = dom_fut.result()
+
+        prob_fut = self._get_problem.call_async(GetProblem.Request())
+        rclpy.spin_until_future_complete(self, prob_fut)
+        prob_resp = prob_fut.result()
+
+        if dom_resp is None or not dom_resp.success:
+            self.get_logger().error('!!! Could not fetch domain from domain_expert')
+            return []
+        self.get_logger().info(f'>>> Domain fetched ({len(dom_resp.domain)} chars)')
+
+        if prob_resp is None or not prob_resp.success:
+            self.get_logger().error('!!! Could not fetch problem from problem_expert')
+            return []
+        self.get_logger().info(f'>>> Problem fetched ({len(prob_resp.problem)} chars)')
+
+        self.get_logger().info(f'DOMAIN:\n{dom_resp.domain}')
+        self.get_logger().info(f'PROBLEM:\n{prob_resp.problem}')
+        # Always log a brief problem summary to spot missing goal/instances
+        prob_lines = prob_resp.problem.splitlines()
+        has_goal   = any(':goal' in l for l in prob_lines)
+        has_init   = any(':init' in l for l in prob_lines)
+        has_obj    = any(':objects' in l for l in prob_lines)
+        self.get_logger().info(
+            f'>>> Problem check — :objects={has_obj} :init={has_init} :goal={has_goal}')
+        if not has_goal:
+            self.get_logger().error('!!! Problem has no :goal section — planner will fail')
+
         req = GetPlan.Request()
+        req.domain = dom_resp.domain
+        req.problem = prob_resp.problem
         future = self._planner.call_async(req)
-        rclpy.spin_until_future_complete(self, future)
+        rclpy.spin_until_future_complete(self, future, timeout_sec=20.0)
+        if not future.done():
+            self.get_logger().warning('!!! Planner timed out after 20 s — will use fallback order')
+            return []
         resp = future.result()
         if resp is None or not resp.success:
-            self.get_logger().error('Planner returned no plan')
+            self.get_logger().error('!!! Planner returned no plan')
             return []
+        self.get_logger().info(f'>>> Plan received: {len(resp.plan.items)} actions')
         return list(resp.plan.items)
 
     @staticmethod
     def _extract_waypoint_order(plan_items) -> list[str]:
-        """Pull the destination wp from every visit_* action in plan order."""
+        """Pull the waypoint from every visit_* action in plan order.
+
+        visit_* actions are now in-place: (visit_critical ?bot ?loc) — 3 tokens.
+        'move' actions are pure transit and are ignored here.
+        """
         order = []
         for item in plan_items:
             action = item.action.strip().strip('()')
@@ -121,28 +168,44 @@ class EnergyManager(Node):
                 continue
             verb = tokens[0]
             if verb in ('visit_critical', 'visit_high', 'visit_waypoint'):
-                if len(tokens) >= 4:
-                    order.append(tokens[3])
+                if len(tokens) >= 3:
+                    order.append(tokens[2])
         return order
 
     # --------------------------------------------------------------- problem sync
     def _remove_pred(self, predicate: str) -> None:
         if not self._remove_predicate.wait_for_service(timeout_sec=2.0):
+            self.get_logger().warning(f'!!! remove_pred: service unavailable, skipping {predicate}')
             return
-        req = RemoveProblemPredicate.Request()
-        if hasattr(req, 'predicate'):
-            req.predicate = predicate
+        tokens = predicate.strip().strip('()').split()
+        if not tokens:
+            return
+        req = AffectNode.Request()
+        req.node.node_type = PNode.PREDICATE
+        req.node.name = tokens[0]
+        for arg in tokens[1:]:
+            param = Param()
+            param.name = arg
+            req.node.parameters.append(param)
         future = self._remove_predicate.call_async(req)
         rclpy.spin_until_future_complete(self, future)
+        resp = future.result()
+        if resp is None or not resp.success:
+            self.get_logger().error(f'!!! remove_pred FAILED: {predicate}'
+                                    + (f' — {resp.error_info}' if resp else ''))
+        else:
+            self.get_logger().debug(f'>>> remove_pred OK: {predicate}')
 
     def _mark_visited(self, wp: str, critical_wp: str, high_wp: str):
         self.problem._add_predicate(f'(visited {wp})')
         if wp == critical_wp:
-            self._remove_pred('(critical_energy_active)')
+            self._remove_pred('(phase_critical)')
             self._remove_pred(f'(critical_energy_at {wp})')
+            self.problem._add_predicate('(phase_high)')
         if wp == high_wp:
-            self._remove_pred('(high_energy_active)')
+            self._remove_pred('(phase_high)')
             self._remove_pred(f'(high_energy_at {wp})')
+            self.problem._add_predicate('(phase_normal)')
 
     def _reset_sweep(self, wp_names: list[str]):
         for wp in wp_names:
@@ -255,6 +318,11 @@ class EnergyManager(Node):
         )
         sys.stdout.flush()
 
+    @staticmethod
+    def _fallback_order(wp_names: list[str], critical_wp: str, high_wp: str) -> list[str]:
+        others = [w for w in wp_names if w not in (critical_wp, high_wp)]
+        return [critical_wp, high_wp] + others
+
     # ---------------------------------------------------------------  main loop
     def run(self):
         wp_names = list(WAYPOINTS.keys())
@@ -270,9 +338,10 @@ class EnergyManager(Node):
                 plan_items = self._get_plan()
                 order      = self._extract_waypoint_order(plan_items)
                 if not order:
-                    self.get_logger().error('Empty plan – aborting sweep')
-                    time.sleep(2.0)
-                    continue
+                    order = self._fallback_order(wp_names, critical_wp, high_wp)
+                    self.get_logger().warning(
+                        f'!!! Using fallback order: {" -> ".join(order)}')
+                self.get_logger().info(f'>>> Waypoint order: {" -> ".join(order)}')
 
                 sys.stdout.write(
                     f'{_C}  Plan order: {" → ".join(order)}{_RST}\n\n')

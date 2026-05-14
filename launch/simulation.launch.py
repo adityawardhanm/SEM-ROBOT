@@ -30,6 +30,7 @@ from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
 
+
 def generate_launch_description():
     pkg_share  = get_package_share_directory('SEM_ROBOT')
     pddl_domain = os.path.join(pkg_share, 'pddl', 'domain.pddl')
@@ -49,7 +50,11 @@ def generate_launch_description():
         PythonLaunchDescriptionSource(os.path.join(
             get_package_share_directory('turtlebot3_gazebo'),
             'launch', 'turtlebot3_house.launch.py')),
-        launch_arguments={'use_sim_time': use_sim_time}.items(),
+        launch_arguments={
+            'use_sim_time': use_sim_time,
+            'x_pose': '-2.587',
+            'y_pose':  '3.259',
+        }.items(),
     )
 
     # ---------------------------------------------------------------- Nav2

@@ -1,0 +1,1 @@
+/home/adx/SEM-ROBOT/pddl/domain.pddl

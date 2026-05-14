@@ -1,0 +1,24 @@
+Original waypoint coordinates (map frame, snapped with AMCL initial pose at 0,0,0)
+Saved before applying the -2 / -0.5 origin shift on 2026-05-14.
+
+WAYPOINTS = {
+    'top_left_room':       (5.028,  1.546),
+    'top_right_room':      (5.586, -2.869),
+    'center_room':         (-2.587, 3.259),
+    'center_storage_room': (1.221,  2.937),
+    'bottom_left_room':    (-6.281, 3.329),
+    'bottom_right_room':   (-6.214, -1.379),
+}
+
+CONNECTIONS = {
+    ('bottom_left_room', 'bottom_right_room'),
+    ('bottom_left_room', 'center_room'),
+    ('center_room', 'top_left_room'),
+    ('center_room', 'center_storage_room'),
+    ('top_left_room', 'top_right_room'),
+    ('top_left_room', 'center_storage_room'),
+}
+
+Shift applied: delta_x = -2.0, delta_y = -0.5
+(AMCL initial pose moved from (0,0,0) to (-2.0, -0.5, 0.0))
+New coords = old_x + (-2.0),  old_y + (-0.5)

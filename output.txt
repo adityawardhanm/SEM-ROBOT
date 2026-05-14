@@ -1,0 +1,1946 @@
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750570.264478987] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750571.314572920] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750572.314502921] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750573.364443104] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750574.364473345] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750575.414444503] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750576.414443834] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750577.464443394] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750578.514446184] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750579.514482849] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750580.564480484] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750581.564447623] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750582.614491181] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750583.664482103] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750584.664480451] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750585.714480342] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750586.714444666] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750587.764576360] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750588.764479951] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750589.814445702] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750590.814479692] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750591.864488726] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750592.864444854] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750593.914444957] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750594.964492683] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750595.964479439] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750597.014443049] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750598.014446067] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750599.064559284] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750600.064485151] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750601.114465980] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750602.164473269] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750602.164618714] [controller_server]: Reached the goal!
+[component_container_isolated-5] [INFO] [1778750602.213917489] [bt_navigator]: Goal succeeded
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[energy_manager.py-9] [INFO] [1778750603.997502894] [energy_manager]: Arrived at bottom_right_room
+[energy_manager.py-9] [INFO] [1778750603.997805382] [energy_manager]: [bottom_right_room] occupancy = False
+[energy_manager.py-9] [INFO] [1778750603.997985908] [energy_manager]: [bottom_right_room] light_on = False
+[energy_manager.py-9] bottom_right_room            critical     NO  OFF light kept OFF   45.1s  [OK]
+[energy_manager.py-9] [INFO] [1778750604.001206669] [energy_manager]: Navigating to bottom_left_room (-6.904, 3.929)
+[component_container_isolated-5] [INFO] [1778750604.001595652] [bt_navigator]: Begin navigating from current location (-6.07, -1.05) to (-6.90, 3.93)
+[component_container_isolated-5] [INFO] [1778750604.021950750] [controller_server]: Received a goal, begin computing control effort.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750605.072218566] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750606.122099271] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750607.122109406] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750608.172062485] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750609.172094570] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750610.222061877] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750611.222061064] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750612.272066509] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750613.322061200] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750614.322061373] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750615.372096651] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750616.372117643] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750617.422062407] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750618.472063174] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750619.472060226] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750620.522063738] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750621.522101388] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750622.572098942] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750623.572060555] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750624.622066941] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750625.672063516] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750626.672179822] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750627.722062563] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750628.722066712] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750629.772103317] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750630.772092949] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750631.822112381] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750632.822065651] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750633.872064008] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750634.672128765] [controller_server]: Reached the goal!
+[component_container_isolated-5] [INFO] [1778750634.711858856] [bt_navigator]: Goal succeeded
+[energy_manager.py-9] [INFO] [1778750635.070962670] [energy_manager]: Arrived at bottom_left_room
+[energy_manager.py-9] [INFO] [1778750635.071330324] [energy_manager]: [bottom_left_room] occupancy = False
+[energy_manager.py-9] [INFO] [1778750635.071664558] [energy_manager]: [bottom_left_room] light_on = False
+[energy_manager.py-9] bottom_left_room             high         NO  OFF light kept OFF   31.1s  [OK]
+[energy_manager.py-9] [INFO] [1778750635.075260925] [energy_manager]: Navigating to top_left_room (5.396, 1.829)
+[component_container_isolated-5] [INFO] [1778750635.075652334] [bt_navigator]: Begin navigating from current location (-6.77, 3.62) to (5.40, 1.83)
+[component_container_isolated-5] [INFO] [1778750635.096132524] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-5] [INFO] [1778750636.146291141] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750637.196294965] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750638.196256771] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750639.246256242] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750640.246296241] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750641.296260371] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750642.296300055] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750643.346305453] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750644.396257547] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750645.396260644] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750646.446286119] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750647.446286212] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750648.496288956] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750649.496255628] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750650.546258320] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750651.546256709] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750652.596295014] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750653.596255955] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750654.646418990] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750655.696291270] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750656.696370520] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750657.746257608] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750658.746289802] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750659.796296054] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750660.846407614] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750661.846262522] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750662.896264748] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750663.896261062] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750664.946299613] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750665.946260549] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750666.996261299] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750668.046260785] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750669.046378160] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750670.096290347] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750671.096256895] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750672.146259229] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750673.146290587] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750674.196295011] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750675.246300632] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750676.246300243] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750677.296301070] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750678.296293188] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750679.346289864] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750680.346292838] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750681.396295826] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750682.446259185] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750683.446382741] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750684.496257340] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750685.496259812] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750686.546304182] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750687.546258145] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750688.596298593] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750689.646256751] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750690.646256156] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750691.696413522] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750692.696297361] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750693.746259424] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750694.746322384] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750695.796259569] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750696.846287466] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750697.846293520] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750698.896296679] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750699.896261017] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750700.946294714] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750701.996368439] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750702.996303463] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750704.046402215] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0000 Wh  (0.000000 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750705.046259641] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750706.096261075] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750707.146388006] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750708.146296953] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750709.196286681] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750710.196260347] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750711.246260344] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750712.246284377] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750712.996357894] [controller_server]: Reached the goal!
+[component_container_isolated-5] [INFO] [1778750713.035841525] [bt_navigator]: Goal succeeded
+[energy_manager.py-9] [INFO] [1778750714.253285285] [energy_manager]: Arrived at top_left_room
+[energy_manager.py-9] [INFO] [1778750714.253699076] [energy_manager]: [top_left_room] occupancy = True
+[energy_manager.py-9] [INFO] [1778750714.254057105] [energy_manager]: [top_left_room] light_on = False
+[energy_manager.py-9] [INFO] [1778750714.255297299] [energy_manager]: [top_left_room] turning light ON
+[energy_manager.py-9] top_left_room                normal       YES ON  light kept ON   79.2s  [OK]
+[energy_manager.py-9] [INFO] [1778750714.256732977] [energy_manager]: Navigating to top_right_room (5.896, -2.571)
+[component_container_isolated-5] [INFO] [1778750714.257102405] [bt_navigator]: Begin navigating from current location (5.16, 1.61) to (5.90, -2.57)
+[component_container_isolated-5] [INFO] [1778750714.277538955] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-5] [WARN] [1778750715.287760297] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-5] [INFO] [1778750715.327662367] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!) ◄
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0083 Wh  (0.000008 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750716.327689067] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750717.377658059] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750718.427652928] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750719.427653875] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750720.477652614] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.0917 Wh  (0.000092 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750721.477654303] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750722.527777506] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750723.577655958] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.1500 Wh  (0.000150 kWh)
+[component_container_isolated-5] [INFO] [1778750724.577658426] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.1583 Wh  (0.000158 kWh)
+[component_container_isolated-5] [INFO] [1778750725.627685916] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750726.627656955] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750727.677655714] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750728.677657089] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750729.727690098] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750730.727657244] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.2583 Wh  (0.000258 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750731.777657477] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750732.777653534] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750733.827652727] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.3167 Wh  (0.000317 kWh)
+[component_container_isolated-5] [INFO] [1778750734.827655315] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.3250 Wh  (0.000325 kWh)
+[component_container_isolated-5] [INFO] [1778750735.877654500] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.3417 Wh  (0.000342 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750736.877653626] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750737.927656509] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750738.927657935] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750739.977656263] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750741.027672471] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750741.777778540] [controller_server]: Reached the goal!
+[component_container_isolated-5] [INFO] [1778750741.817327422] [bt_navigator]: Goal succeeded
+[energy_manager.py-9] [INFO] [1778750743.320741317] [energy_manager]: Arrived at top_right_room
+[energy_manager.py-9] [INFO] [1778750743.320950611] [energy_manager]: [top_right_room] occupancy = False
+[energy_manager.py-9] [INFO] [1778750743.321101271] [energy_manager]: [top_right_room] light_on = False
+[energy_manager.py-9] top_right_room               normal       NO  OFF light kept OFF   29.1s  [OK]
+[energy_manager.py-9] [INFO] [1778750743.322169104] [energy_manager]: Navigating to center_room (-2.904, 3.029)
+[component_container_isolated-5] [INFO] [1778750743.322683748] [bt_navigator]: Begin navigating from current location (5.72, -2.30) to (-2.90, 3.03)
+[component_container_isolated-5] [INFO] [1778750743.343187415] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-5] [INFO] [1778750744.393338202] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.4833 Wh  (0.000483 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.4917 Wh  (0.000492 kWh)
+[component_container_isolated-5] [INFO] [1778750745.443306172] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750746.443335032] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750747.493300107] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750748.493298687] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750749.543331906] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750750.593329329] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750751.593413424] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750752.643338377] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750753.643299350] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.6500 Wh  (0.000650 kWh)
+[component_container_isolated-5] [INFO] [1778750754.693298288] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.6583 Wh  (0.000658 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750755.693308227] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [ERROR] [1778750755.743594031] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[component_container_isolated-5] [WARN] [1778750755.743637581] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[component_container_isolated-5] [INFO] [1778750755.763006160] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-5] [INFO] [1778750755.763624084] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-5] [WARN] [1778750755.883966638] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[component_container_isolated-5] [INFO] [1778750756.737592253] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750757.792625917] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750758.797996174] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750759.803288340] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750760.859986924] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.7583 Wh  (0.000758 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750761.864757823] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750762.919801397] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750763.924489809] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.8167 Wh  (0.000817 kWh)  ← FLIPPED
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.8250 Wh  (0.000825 kWh)
+[component_container_isolated-5] [INFO] [1778750764.979498830] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750765.984028594] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750766.984027494] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750768.034065247] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750769.084030320] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied) ◄
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750770.084021977] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750771.134025768] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750772.134062674] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750773.184026901] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750774.234033688] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750775.234127288] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750776.284022413] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750777.284024544] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750778.334063866] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750779.384025738] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750780.384025732] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750781.434027446] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750782.434023394] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750783.484023705] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750784.484027041] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750785.534150828] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750786.534063089] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750787.584023631] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750788.634056181] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750789.634073029] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750790.684067445] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750791.684024192] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750792.734025713] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750793.734022907] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750794.784091657] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750795.784028697] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750796.834023333] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750797.834030215] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750798.884091838] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750799.934063229] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750800.934062652] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750801.984028943] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750802.984037051] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750804.034030122] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750805.084029454] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750806.084022613] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750807.134136287] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750808.134061255] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750809.184082762] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750810.184027393] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750811.234047264] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750812.234063092] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750813.284026394] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750814.334023919] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750815.334025130] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750816.384026140] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750817.384069839] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750818.434069697] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750819.484028798] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750820.484020314] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750821.534030964] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750822.534052940] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750823.584069097] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750823.834195066] [controller_server]: Reached the goal!
+[component_container_isolated-5] [INFO] [1778750823.872862880] [bt_navigator]: Goal succeeded
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[energy_manager.py-9] [INFO] [1778750824.505801867] [energy_manager]: Arrived at center_room
+[energy_manager.py-9] [INFO] [1778750824.506017298] [energy_manager]: [center_room] occupancy = False
+[energy_manager.py-9] [INFO] [1778750824.506175263] [energy_manager]: [center_room] light_on = False
+[energy_manager.py-9] center_room                  normal       NO  OFF light kept OFF   81.2s  [OK]
+[energy_manager.py-9] [INFO] [1778750824.507301618] [energy_manager]: Navigating to center_storage_room (1.596, 2.929)
+[component_container_isolated-5] [INFO] [1778750824.507684701] [bt_navigator]: Begin navigating from current location (-2.79, 2.72) to (1.60, 2.93)
+[component_container_isolated-5] [INFO] [1778750824.528267580] [controller_server]: Received a goal, begin computing control effort.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)
+[component_container_isolated-5] [INFO] [1778750825.578517688] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750826.628416990] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9000 Wh  (0.000900 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750827.628387702] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!) ◄
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   0.9083 Wh  (0.000908 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750828.678419029] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750829.678387311] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750830.728387062] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750831.728391849] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750832.778386572] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750833.828389459] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.0083 Wh  (0.001008 kWh)
+[component_container_isolated-5] [INFO] [1778750834.828386432] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.0167 Wh  (0.001017 kWh)
+[component_container_isolated-5] [INFO] [1778750835.878454435] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750836.878386810] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750837.928426855] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750838.978388975] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750839.978387742] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.1083 Wh  (0.001108 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750841.028390453] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750842.028427087] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750843.078429628] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750844.078386681] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.1750 Wh  (0.001175 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.1833 Wh  (0.001183 kWh)
+[component_container_isolated-5] [INFO] [1778750845.128386771] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750846.128387039] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750847.178526718] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750848.178418666] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750849.228421615] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750850.278914434] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750851.278389444] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.2917 Wh  (0.001292 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750852.328346428] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750853.328386447] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750854.378389801] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.3417 Wh  (0.001342 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.3500 Wh  (0.001350 kWh)
+[component_container_isolated-5] [INFO] [1778750855.428390792] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750856.428388217] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750857.478426275] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750858.478431537] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.4083 Wh  (0.001408 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750859.528432398] [controller_server]: Passing new path to controller.
+^A[component_container_isolated-5] [INFO] [1778750860.528423905] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750861.578498981] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750862.578388287] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750863.628431782] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.5083 Wh  (0.001508 kWh)
+[component_container_isolated-5] [INFO] [1778750864.678358355] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.5167 Wh  (0.001517 kWh)
+[component_container_isolated-5] [INFO] [1778750865.678422168] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750866.728386841] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750867.728389609] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750868.778421649] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750869.778421186] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750870.828421650] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied) ◄
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:   1.6167 Wh  (0.001617 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778750871.878418632] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778750872.878418419] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.4333 Wh  (0.011433 kWh)
+[component_container_isolated-5] [INFO] [1778751345.356036711] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.4417 Wh  (0.011442 kWh)
+[component_container_isolated-5] [INFO] [1778751346.405957245] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751347.406043417] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751348.456010143] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751349.456043122] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751350.506038257] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751351.506006027] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751352.556003767] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751353.606006723] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751354.606036386] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.6000 Wh  (0.011600 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.6083 Wh  (0.011608 kWh)
+[component_container_isolated-5] [INFO] [1778751355.656004849] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751356.656041957] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751357.706003248] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751358.706031871] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.6750 Wh  (0.011675 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751359.756049119] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751360.806005921] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751361.806001136] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751362.856045676] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751363.856128306] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751364.906004606] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.7667 Wh  (0.011767 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.7750 Wh  (0.011775 kWh)
+[component_container_isolated-5] [INFO] [1778751365.956001819] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751366.956003147] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751368.006002970] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751369.006037927] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.8500 Wh  (0.011850 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751370.055988527] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751371.056037999] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751372.106040256] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751373.156037018] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.9083 Wh  (0.011908 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751374.156012335] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.9333 Wh  (0.011933 kWh)
+[component_container_isolated-5] [INFO] [1778751375.206037980] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  11.9417 Wh  (0.011942 kWh)
+[component_container_isolated-5] [INFO] [1778751376.206138853] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751377.256033885] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751378.306035033] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751379.306006514] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied) ◄
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0083 Wh  (0.012008 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751380.356005235] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751381.356006247] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751382.406008951] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0083 Wh  (0.012008 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751383.456005181] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751384.456006199] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0083 Wh  (0.012008 kWh)
+[component_container_isolated-5] [INFO] [1778751385.506046748] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0083 Wh  (0.012008 kWh)
+[component_container_isolated-5] [INFO] [1778751386.506004836] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751387.556031221] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751388.606026609] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751389.605984914] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751390.656038935] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751391.656001466] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751392.706001507] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751393.706006462] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751394.756042133] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0083 Wh  (0.012008 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0083 Wh  (0.012008 kWh)
+[component_container_isolated-5] [INFO] [1778751395.756037338] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751396.806034345] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751397.856040551] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751398.856032863] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751399.906003218] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751400.906040561] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!) ◄
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0167 Wh  (0.012017 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751401.956003914] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751403.006110602] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751404.006114818] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0750 Wh  (0.012075 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751405.056167946] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0833 Wh  (0.012083 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.0917 Wh  (0.012092 kWh)
+[component_container_isolated-5] [INFO] [1778751406.056037554] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751407.106037954] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751408.106005781] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [WARN] [1778751409.095891471] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[component_container_isolated-5] [INFO] [1778751409.156039247] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751410.156003475] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751411.206002663] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751412.206004324] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751413.256004542] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751414.256144967] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.2500 Wh  (0.012250 kWh)
+[component_container_isolated-5] [INFO] [1778751415.306148447] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.2583 Wh  (0.012258 kWh)
+[component_container_isolated-5] [INFO] [1778751416.306003452] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751417.356020223] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751418.356030390] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.3167 Wh  (0.012317 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751419.406005136] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751420.406008045] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751421.456005610] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751422.456122305] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751423.506001992] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751424.506109957] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.4167 Wh  (0.012417 kWh)
+[component_container_isolated-5] [INFO] [1778751425.556003777] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.4250 Wh  (0.012425 kWh)
+[component_container_isolated-5] [INFO] [1778751426.556003779] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751427.606032842] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751428.656002681] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751429.656124960] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.5000 Wh  (0.012500 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751430.706104158] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751431.706042788] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751432.756103952] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751433.756044060] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!) ◄
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.5833 Wh  (0.012583 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751434.806001069] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.6000 Wh  (0.012600 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.6167 Wh  (0.012617 kWh)
+[component_container_isolated-5] [INFO] [1778751435.806004500] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751436.856003730] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751437.856037674] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751438.906117297] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751439.906001570] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751440.956001952] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.8000 Wh  (0.012800 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751441.955998908] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751443.006000037] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751444.056001360] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751445.056000401] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.9333 Wh  (0.012933 kWh)
+[component_container_isolated-5] [INFO] [1778751445.606079461] [controller_server]: Reached the goal!
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  12.9500 Wh  (0.012950 kWh)
+[component_container_isolated-5] [INFO] [1778751445.645394150] [bt_navigator]: Goal succeeded
+[energy_manager.py-9] [INFO] [1778751445.920764537] [energy_manager]: Arrived at bottom_right_room
+[energy_manager.py-9] [INFO] [1778751445.920979675] [energy_manager]: [bottom_right_room] occupancy = False
+[energy_manager.py-9] [INFO] [1778751445.921139202] [energy_manager]: [bottom_right_room] light_on = False
+[energy_manager.py-9] bottom_right_room            normal       NO  OFF light kept OFF  125.3s  [OK]
+[energy_manager.py-9] 
+[energy_manager.py-9] ──────────────────────────────────────────────────────────────────────────────
+[energy_manager.py-9]   Sweep complete.  Waypoints visited: 6   Failures: 0   Lights corrected: 4
+[energy_manager.py-9]   Cumulative wasted energy: 12.7500 Wh  (0.012750 kWh)
+[energy_manager.py-9] ══════════════════════════════════════════════════════════════════════════════
+[energy_manager.py-9] 
+[energy_manager.py-9] [INFO] [1778751446.934372128] [energy_manager]: >>> _add_goal: tree has 7 nodes (6 sub-goals)
+[energy_manager.py-9] [INFO] [1778751446.934863468] [energy_manager]: >>> add_goal OK
+[energy_manager.py-9] [INFO] [1778751446.935055684] [energy_manager]: >>> Problem setup complete: start=center_room critical=top_left_room high=bottom_right_room
+[energy_manager.py-9] 
+[energy_manager.py-9] ══════════════════════════════════════════════════════════════════════════════
+[energy_manager.py-9]   SWEEP #3   start=center_room   critical=top_left_room   high=bottom_right_room
+[energy_manager.py-9] ══════════════════════════════════════════════════════════════════════════════
+[energy_manager.py-9] Waypoint                     Priority      Occ  Light  Action                 Time
+[energy_manager.py-9] ──────────────────────────────────────────────────────────────────────────────
+[energy_manager.py-9] [INFO] [1778751446.936466410] [energy_manager]: >>> Domain fetched (1755 chars)
+[energy_manager.py-9] [INFO] [1778751446.936659670] [energy_manager]: >>> Problem fetched (1081 chars)
+[energy_manager.py-9] [INFO] [1778751446.936827391] [energy_manager]: DOMAIN:
+[energy_manager.py-9] (define (domain sem)
+[energy_manager.py-9] (:requirements :negative-preconditions :strips :typing )
+[energy_manager.py-9] 
+[energy_manager.py-9] (:types
+[energy_manager.py-9]         robot - object
+[energy_manager.py-9]         waypoint - object
+[energy_manager.py-9] )
+[energy_manager.py-9] 
+[energy_manager.py-9] (:constants
+[energy_manager.py-9] )
+[energy_manager.py-9] 
+[energy_manager.py-9] (:predicates
+[energy_manager.py-9]         (connected ?from - waypoint ?to - waypoint)
+[energy_manager.py-9]         (critical_energy_at ?loc - waypoint)
+[energy_manager.py-9]         (high_energy_at ?loc - waypoint)
+[energy_manager.py-9]         (phase_critical)
+[energy_manager.py-9]         (phase_high)
+[energy_manager.py-9]         (phase_normal)
+[energy_manager.py-9]         (robot_at ?bot - robot ?loc - waypoint)
+[energy_manager.py-9]         (visited ?loc - waypoint)
+[energy_manager.py-9] )
+[energy_manager.py-9] 
+[energy_manager.py-9] (:functions
+[energy_manager.py-9] )
+[energy_manager.py-9] 
+[energy_manager.py-9] (:action move
+[energy_manager.py-9]         :parameters (?bot - robot ?from - waypoint ?to - waypoint)
+[energy_manager.py-9]         :precondition (and
+[energy_manager.py-9]             (robot_at ?bot ?from)
+[energy_manager.py-9]             (connected ?from ?to)
+[energy_manager.py-9]         )
+[energy_manager.py-9]         :effect (and
+[energy_manager.py-9]             (not (robot_at ?bot ?from))
+[energy_manager.py-9]             (robot_at ?bot ?to)
+[energy_manager.py-9]         )
+[energy_manager.py-9]     )
+[energy_manager.py-9] (:action visit_critical
+[energy_manager.py-9]         :parameters (?bot - robot ?loc - waypoint)
+[energy_manager.py-9]         :precondition (and
+[energy_manager.py-9]             (robot_at ?bot ?loc)
+[energy_manager.py-9]             (phase_critical)
+[energy_manager.py-9]             (critical_energy_at ?loc)
+[energy_manager.py-9]         )
+[energy_manager.py-9]         :effect (and
+[energy_manager.py-9]             (visited ?loc)
+[energy_manager.py-9]             (not (phase_critical))
+[energy_manager.py-9]             (not (critical_energy_at ?loc))
+[energy_manager.py-9]             (phase_high)
+[energy_manager.py-9]         )
+[energy_manager.py-9]     )
+[energy_manager.py-9] (:action visit_high
+[energy_manager.py-9]         :parameters (?bot - robot ?loc - waypoint)
+[energy_manager.py-9]         :precondition (and
+[energy_manager.py-9]             (robot_at ?bot ?loc)
+[energy_manager.py-9]             (phase_high)
+[energy_manager.py-9]             (high_energy_at ?loc)
+[energy_manager.py-9]         )
+[energy_manager.py-9]         :effect (and
+[energy_manager.py-9]             (visited ?loc)
+[energy_manager.py-9]             (not (phase_high))
+[energy_manager.py-9]             (not (high_energy_at ?loc))
+[energy_manager.py-9]             (phase_normal)
+[energy_manager.py-9]         )
+[energy_manager.py-9]     )
+[energy_manager.py-9] (:action visit_waypoint
+[energy_manager.py-9]         :parameters (?bot - robot ?loc - waypoint)
+[energy_manager.py-9]         :precondition (and
+[energy_manager.py-9]             (robot_at ?bot ?loc)
+[energy_manager.py-9]             (phase_normal)
+[energy_manager.py-9]             (not (visited ?loc))
+[energy_manager.py-9]         )
+[energy_manager.py-9]         :effect (visited ?loc)
+[energy_manager.py-9]     )
+[energy_manager.py-9] )
+[energy_manager.py-9] 
+[energy_manager.py-9] [INFO] [1778751446.937006360] [energy_manager]: PROBLEM:
+[energy_manager.py-9] ( define ( problem problem_1 )
+[energy_manager.py-9] ( :domain sem )
+[energy_manager.py-9] ( :objects
+[energy_manager.py-9]   turtlebot - robot
+[energy_manager.py-9]   top_left_room top_right_room center_room center_storage_room bottom_left_room bottom_right_room - waypoint
+[energy_manager.py-9] )
+[energy_manager.py-9] ( :init
+[energy_manager.py-9]   ( robot_at turtlebot center_room )
+[energy_manager.py-9]   ( connected top_left_room top_right_room )
+[energy_manager.py-9]   ( connected top_right_room top_left_room )
+[energy_manager.py-9]   ( connected center_room top_left_room )
+[energy_manager.py-9]   ( connected top_left_room center_room )
+[energy_manager.py-9]   ( connected bottom_left_room bottom_right_room )
+[energy_manager.py-9]   ( connected bottom_right_room bottom_left_room )
+[energy_manager.py-9]   ( connected bottom_left_room center_room )
+[energy_manager.py-9]   ( connected center_room bottom_left_room )
+[energy_manager.py-9]   ( connected top_left_room center_storage_room )
+[energy_manager.py-9]   ( connected center_storage_room top_left_room )
+[energy_manager.py-9]   ( connected center_room center_storage_room )
+[energy_manager.py-9]   ( connected center_storage_room center_room )
+[energy_manager.py-9]   ( phase_critical )
+[energy_manager.py-9]   ( critical_energy_at top_left_room )
+[energy_manager.py-9]   ( high_energy_at bottom_right_room )
+[energy_manager.py-9] )
+[energy_manager.py-9] ( :goal
+[energy_manager.py-9]   ( and
+[energy_manager.py-9]           ( visited top_left_room )
+[energy_manager.py-9]           ( visited top_right_room )
+[energy_manager.py-9]           ( visited center_room )
+[energy_manager.py-9]           ( visited center_storage_room )
+[energy_manager.py-9]           ( visited bottom_left_room )
+[energy_manager.py-9]           ( visited bottom_right_room )
+[energy_manager.py-9]   )
+[energy_manager.py-9] )
+[energy_manager.py-9] )
+[energy_manager.py-9] 
+[energy_manager.py-9] [INFO] [1778751446.937378148] [energy_manager]: >>> Problem check — :objects=True :init=True :goal=True
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                    NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied) ◄
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.0917 Wh  (0.013092 kWh)  ← FLIPPED
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.1500 Wh  (0.013150 kWh)  ← FLIPPED
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.1750 Wh  (0.013175 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room           YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.1833 Wh  (0.013183 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.2750 Wh  (0.013275 kWh)  ← FLIPPED
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.3417 Wh  (0.013342 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.3500 Wh  (0.013350 kWh)
+[energy_manager.py-9] [WARN] [1778751466.938313416] [energy_manager]: !!! Planner timed out after 20 s — will use fallback order
+[energy_manager.py-9] [WARN] [1778751466.938735176] [energy_manager]: !!! Using fallback order: top_left_room -> bottom_right_room -> top_right_room -> center_room -> center_storage_room -> bottom_left_room
+[energy_manager.py-9] [INFO] [1778751466.939122033] [energy_manager]: >>> Waypoint order: top_left_room -> bottom_right_room -> top_right_room -> center_room -> center_storage_room -> bottom_left_room
+[energy_manager.py-9]   Plan order: top_left_room → bottom_right_room → top_right_room → center_room → center_storage_room → bottom_left_room
+[energy_manager.py-9] 
+[energy_manager.py-9] [INFO] [1778751466.940260941] [energy_manager]: Navigating to top_left_room (5.396, 1.829)
+[component_container_isolated-5] [INFO] [1778751466.940715947] [bt_navigator]: Begin navigating from current location (-6.08, -1.05) to (5.40, 1.83)
+[component_container_isolated-5] [INFO] [1778751466.961326016] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-5] [INFO] [1778751468.011452644] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751469.061488597] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751470.061560455] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751471.111447225] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                  NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty) ◄
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4500 Wh  (0.013450 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751472.111477944] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751473.161453361] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751474.211544703] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied) ◄
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4917 Wh  (0.013492 kWh)  ← FLIPPED
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4917 Wh  (0.013492 kWh)
+[component_container_isolated-5] [INFO] [1778751475.211447415] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room              NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4917 Wh  (0.013492 kWh)
+[component_container_isolated-5] [INFO] [1778751476.261478692] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751477.261482017] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751478.311494361] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751479.311562945] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751480.361473945] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751481.361471277] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751482.411443944] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751483.461553574] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751484.461476441] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!) ◄
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4917 Wh  (0.013492 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751485.511441620] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4917 Wh  (0.013492 kWh)
+[component_container_isolated-5] [INFO] [1778751486.511475367] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751487.561441230] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751488.561440545] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751489.611449599] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751490.661472990] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751491.661472857] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751492.711555611] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751493.711482368] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751494.711550064] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4917 Wh  (0.013492 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room              YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.4917 Wh  (0.013492 kWh)
+[component_container_isolated-5] [INFO] [1778751495.761478771] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751496.761470601] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!) ◄
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.5000 Wh  (0.013500 kWh)  ← FLIPPED
+[component_container_isolated-5] [INFO] [1778751497.811559543] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751498.861473322] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751499.861476916] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751500.911477537] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751501.911474329] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751502.961442317] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751504.011554574] [controller_server]: Passing new path to controller.
+[component_container_isolated-5] [INFO] [1778751505.011475466] [controller_server]: Passing new path to controller.
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.6250 Wh  (0.013625 kWh)
+[occupancy_simulator.py-8] 
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] top_left_room                 YES         ON     OK  (light ON,  occupied)
+[occupancy_simulator.py-8] top_right_room                 NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] center_room                   YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] center_storage_room            NO        OFF     OK  (light OFF, empty)
+[occupancy_simulator.py-8] bottom_left_room               NO         ON     WASTE (light ON,  empty!)
+[occupancy_simulator.py-8] bottom_right_room             YES        OFF     WARN (light OFF, occupied!)
+[occupancy_simulator.py-8] ────────────────────────────────────────────────────────────────────────
+[occupancy_simulator.py-8] Cumulative wasted energy:  13.6333 Wh  (0.013633 kWh)
+[component_container_isolated-5] [INFO] [1778751506.061477913] [controller_server]: Passing new path to controller.
+^C[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[rviz2-6] [INFO] [1778751506.672994463] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-3]: process has finished cleanly [pid 15309]
+[ERROR] [occupancy_simulator.py-8]: process has died [pid 15661, exit code 1, cmd '/home/adx/SEM-ROBOT/.ros2_ws/install/SEM_ROBOT/lib/SEM_ROBOT/occupancy_simulator.py --ros-args -r __node:=occupancy_simulator --params-file /tmp/launch_params_v1ra65az'].
+[ERROR] [energy_manager.py-9]: process has died [pid 15807, exit code 1, cmd '/home/adx/SEM-ROBOT/.ros2_ws/install/SEM_ROBOT/lib/SEM_ROBOT/energy_manager.py --ros-args -r __node:=energy_manager --params-file /tmp/launch_params_17gaxrzq'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 15305]
+[INFO] [gzclient-2]: process has finished cleanly [pid 15307]
+[component_container_isolated-5] [INFO] [1778751506.672994403] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_isolated-5] [INFO] [1778751506.673045672] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[component_container_isolated-5] [INFO] [1778751506.673119752] [velocity_smoother]: Deactivating
+[component_container_isolated-5] [INFO] [1778751506.673145200] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[robot_state_publisher-3] [INFO] [1778751506.673063033] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_isolated-5] [INFO] [1778751506.683420163] [velocity_smoother]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751506.683455591] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751506.683462330] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[component_container_isolated-5] [INFO] [1778751506.683474277] [waypoint_follower]: Deactivating
+[component_container_isolated-5] [INFO] [1778751506.683479736] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751506.693671596] [waypoint_follower]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751506.700095816] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751506.700132049] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[component_container_isolated-5] [INFO] [1778751506.700149708] [bt_navigator]: Deactivating
+[component_container_isolated-5] [WARN] [1778751506.700158796] [bt_navigator]: [navigate_to_pose] [ActionServer] Requested to deactivate server but goal is still executing. Should check if action server is running before deactivating.
+[component_container_isolated-5] [INFO] [1778751506.711482532] [controller_server]: Goal was canceled. Stopping the robot.
+[component_container_isolated-5] [INFO] [1778751506.711536604] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[component_container_isolated-5] [WARN] [1778751506.711723642] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-5] [INFO] [1778751506.711945181] [bt_navigator]: Goal canceled
+[component_container_isolated-5] [WARN] [1778751506.711960377] [bt_navigator]: [navigate_to_pose] [ActionServer] Stopping the thread per request.
+[component_container_isolated-5] [INFO] [1778751506.712040749] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751506.722339850] [bt_navigator]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751506.783100604] [lifecycle_manager_navigation]: Have not received a heartbeat from bt_navigator.
+[component_container_isolated-5] [ERROR] [1778751506.783138413] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER bt_navigator IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[component_container_isolated-5] [INFO] [1778751506.783184304] [lifecycle_manager_navigation]: Terminating bond timer...
+[component_container_isolated-5] [INFO] [1778751506.783196131] [lifecycle_manager_navigation]: Resetting managed nodes...
+[component_container_isolated-5] [INFO] [1778751506.783205031] [lifecycle_manager_navigation]: Deactivating velocity_smoother
+[component_container_isolated-5] [WARN] [1778751506.783447621] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-5] [WARN] [1778751506.783461816] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-5] [ERROR] [1778751506.783471287] [velocity_smoother]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-5] [ERROR] [1778751506.783621176] [lifecycle_manager_navigation]: Failed to change state for node: velocity_smoother
+[component_container_isolated-5] [INFO] [1778751506.783645497] [lifecycle_manager_navigation]: Deactivating waypoint_follower
+[component_container_isolated-5] [WARN] [1778751506.783719838] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-5] [WARN] [1778751506.783729117] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-5] [ERROR] [1778751506.783732437] [waypoint_follower]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-5] [ERROR] [1778751506.783819614] [lifecycle_manager_navigation]: Failed to change state for node: waypoint_follower
+[component_container_isolated-5] [INFO] [1778751506.783834115] [lifecycle_manager_navigation]: Deactivating bt_navigator
+[component_container_isolated-5] [WARN] [1778751506.790055119] [rcl_lifecycle]: No transition matching 4 found for current state cleaningup
+[component_container_isolated-5] [WARN] [1778751506.790072247] [rcl_lifecycle]: No transition matching 4 found for current state cleaningup
+[component_container_isolated-5] [ERROR] [1778751506.790076880] [bt_navigator]: Unable to start transition 4 from current state cleaningup: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-5] [ERROR] [1778751506.790282562] [lifecycle_manager_navigation]: Failed to change state for node: bt_navigator
+[component_container_isolated-5] [INFO] [1778751506.790318828] [lifecycle_manager_navigation]: Deactivating behavior_server
+[component_container_isolated-5] [INFO] [1778751506.790412248] [behavior_server]: Deactivating
+[component_container_isolated-5] [INFO] [1778751506.790439147] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751506.792466939] [bt_navigator]: Completed Cleaning up
+[component_container_isolated-5] [INFO] [1778751506.792485400] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751506.792490782] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[component_container_isolated-5] [INFO] [1778751506.792496498] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751506.792500281] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[component_container_isolated-5] [INFO] [1778751506.902340150] [lifecycle_manager_navigation]: Deactivating planner_server
+[component_container_isolated-5] [INFO] [1778751506.902499114] [planner_server]: Deactivating
+[component_container_isolated-5] [INFO] [1778751506.902555836] [global_costmap.global_costmap]: Deactivating
+[occupancy_simulator.py-8] Traceback (most recent call last):
+[occupancy_simulator.py-8]   File "/home/adx/SEM-ROBOT/.ros2_ws/install/SEM_ROBOT/lib/SEM_ROBOT/occupancy_simulator.py", line 160, in <module>
+[occupancy_simulator.py-8]     main()
+[occupancy_simulator.py-8]   File "/home/adx/SEM-ROBOT/.ros2_ws/install/SEM_ROBOT/lib/SEM_ROBOT/occupancy_simulator.py", line 156, in main
+[occupancy_simulator.py-8]     rclpy.shutdown()
+[occupancy_simulator.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[occupancy_simulator.py-8]     _shutdown(context=context)
+[occupancy_simulator.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[occupancy_simulator.py-8]     return context.shutdown()
+[occupancy_simulator.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[occupancy_simulator.py-8]     self.__context.shutdown()
+[occupancy_simulator.py-8] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[energy_manager.py-9] Traceback (most recent call last):
+[energy_manager.py-9]   File "/home/adx/SEM-ROBOT/.ros2_ws/install/SEM_ROBOT/lib/SEM_ROBOT/energy_manager.py", line 381, in <module>
+[energy_manager.py-9]     main()
+[energy_manager.py-9]   File "/home/adx/SEM-ROBOT/.ros2_ws/install/SEM_ROBOT/lib/SEM_ROBOT/energy_manager.py", line 377, in main
+[energy_manager.py-9]     rclpy.shutdown()
+[energy_manager.py-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[energy_manager.py-9]     _shutdown(context=context)
+[energy_manager.py-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[energy_manager.py-9]     return context.shutdown()
+[energy_manager.py-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[energy_manager.py-9]     self.__context.shutdown()
+[energy_manager.py-9] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[INFO] [rviz2-6]: process has finished cleanly [pid 15315]
+[component_container_isolated-5] [INFO] [1778751507.783683598] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[component_container_isolated-5] [INFO] [1778751507.783721566] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751507.896108711] [lifecycle_manager_navigation]: Deactivating smoother_server
+[component_container_isolated-5] [INFO] [1778751507.896407075] [smoother_server]: Deactivating
+[component_container_isolated-5] [INFO] [1778751507.896436611] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.008643866] [lifecycle_manager_navigation]: Deactivating controller_server
+[component_container_isolated-5] [INFO] [1778751508.008943233] [controller_server]: Deactivating
+[component_container_isolated-5] [INFO] [1778751508.008965684] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[component_container_isolated-5] [INFO] [1778751508.008988964] [local_costmap.local_costmap]: Deactivating
+[component_container_isolated-5] [INFO] [1778751508.076110347] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.187954082] [lifecycle_manager_navigation]: Cleaning up velocity_smoother
+[component_container_isolated-5] [WARN] [1778751508.188262782] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-5] [WARN] [1778751508.188273095] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-5] [ERROR] [1778751508.188276741] [velocity_smoother]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-5] [INFO] [1778751508.188571899] [lifecycle_manager_navigation]: Cleaning up waypoint_follower
+[component_container_isolated-5] [WARN] [1778751508.188681175] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-5] [WARN] [1778751508.188691273] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-5] [ERROR] [1778751508.188693979] [waypoint_follower]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-5] [INFO] [1778751508.188923945] [lifecycle_manager_navigation]: Cleaning up bt_navigator
+[component_container_isolated-5] [WARN] [1778751508.193226138] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-5] [WARN] [1778751508.193235307] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-5] [ERROR] [1778751508.193237971] [bt_navigator]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-5] [INFO] [1778751508.193426277] [lifecycle_manager_navigation]: Cleaning up behavior_server
+[component_container_isolated-5] [INFO] [1778751508.193531481] [behavior_server]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.210943986] [lifecycle_manager_navigation]: Cleaning up planner_server
+[component_container_isolated-5] [INFO] [1778751508.211146309] [planner_server]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.218887380] [global_costmap.global_costmap]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.221205331] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[component_container_isolated-5] [INFO] [1778751508.221229824] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[component_container_isolated-5] [INFO] [1778751508.228758235] [lifecycle_manager_navigation]: Cleaning up smoother_server
+[component_container_isolated-5] [INFO] [1778751508.228849073] [smoother_server]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.235091050] [lifecycle_manager_navigation]: Cleaning up controller_server
+[component_container_isolated-5] [INFO] [1778751508.235288487] [controller_server]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.235303256] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[component_container_isolated-5] [INFO] [1778751508.236789871] [local_costmap.local_costmap]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.253887326] [lifecycle_manager_navigation]: Managed nodes have been reset
+[component_container_isolated-5] [INFO] [1778751508.289143338] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[component_container_isolated-5] [INFO] [1778751508.289167773] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.289171301] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[component_container_isolated-5] [INFO] [1778751508.289175840] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.289178848] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[component_container_isolated-5] [INFO] [1778751508.289183750] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.289187534] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[component_container_isolated-5] [INFO] [1778751508.289193263] [lifecycle_manager_localization]: Terminating bond timer...
+[component_container_isolated-5] [INFO] [1778751508.311139065] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[component_container_isolated-5] [INFO] [1778751508.311174116] [amcl]: Deactivating
+[component_container_isolated-5] [INFO] [1778751508.311185093] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.321373521] [amcl]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.324094011] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.324109361] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[component_container_isolated-5] [INFO] [1778751508.324119250] [map_server]: Deactivating
+[component_container_isolated-5] [INFO] [1778751508.324126064] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[component_container_isolated-5] [INFO] [1778751508.334244865] [map_server]: Cleaning up
+[component_container_isolated-5] [INFO] [1778751508.334265039] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[ERROR] [plansys2_node-7]: process[plansys2_node-7] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [component_container_isolated-5]: process[component_container_isolated-5] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [plansys2_node-7]: sending signal 'SIGTERM' to process[plansys2_node-7]
+[INFO] [component_container_isolated-5]: sending signal 'SIGTERM' to process[component_container_isolated-5]
+[plansys2_node-7] [INFO] [1778751512.007685682] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_isolated-5] [INFO] [1778751512.008032102] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [plansys2_node-7]: process[plansys2_node-7] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[ERROR] [component_container_isolated-5]: process[component_container_isolated-5] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[INFO] [plansys2_node-7]: sending signal 'SIGKILL' to process[plansys2_node-7]
+[INFO] [component_container_isolated-5]: sending signal 'SIGKILL' to process[component_container_isolated-5]
+[ERROR] [plansys2_node-7]: process has died [pid 15659, exit code -9, cmd '/opt/ros/humble/lib/plansys2_bringup/plansys2_node --ros-args -r __ns:=/ --params-file /tmp/launch_params_dubfrs6x --params-file /home/adx/SEM-ROBOT/.ros2_ws/install/SEM_ROBOT/share/SEM_ROBOT/config/nav2_params.yaml'].
+[ERROR] [component_container_isolated-5]: process has died [pid 15313, exit code -9, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_bppguyrs --params-file /tmp/launch_params_rah9w7dz -r /tf:=tf -r /tf_static:=tf_static'].
+   ~/SEM-ROBOT  main ≡  ?5 ~10  16m 39.54s   
+ 10:38:37  

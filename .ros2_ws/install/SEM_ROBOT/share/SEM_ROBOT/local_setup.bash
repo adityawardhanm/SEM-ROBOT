@@ -1,0 +1,1 @@
+/home/adx/SEM-ROBOT/.ros2_ws/build/SEM_ROBOT/ament_cmake_environment_hooks/local_setup.bash

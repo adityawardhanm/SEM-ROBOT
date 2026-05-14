@@ -92,9 +92,12 @@ done
 info "Sourcing ROS 2 ${ROS_DISTRO} ..."
 [[ -f "$ROS_SETUP" ]] || die "ROS 2 setup not found at ${ROS_SETUP}. Is ros-humble-* installed?"
 
-# ROS setup.bash may exit non-zero internally; ignore that, then verify ros2.
+# ROS setup.bash references vars like $AMENT_TRACE_SETUP_FILES without defaults;
+# temporarily disable set -u so it doesn't blow up under our strict mode.
 # shellcheck source=/dev/null
+set +u
 source "$ROS_SETUP" || true
+set -u
 
 command -v ros2 >/dev/null 2>&1 || die "ros2 command not found after sourcing ${ROS_SETUP}"
 ok "ROS 2 ${ROS_DISTRO} sourced."
@@ -187,7 +190,11 @@ fi
 
 info "Sourcing install overlay ..."
 # shellcheck source=/dev/null
+# colcon-generated setup.bash references $COLCON_TRACE without a default;
+# temporarily disable set -u so it doesn't blow up under our strict mode.
+set +u
 source "$INSTALL_SETUP" || true
+set -u
 ok "Overlay sourced."
 
 # ── 6. Pre-flight checks ──────────────────────────────────────────────────────
@@ -219,7 +226,26 @@ for m in "${MAP_CANDIDATES[@]}"; do
 done
 [[ -n "$MAP_FOUND" ]] || warn "house_explored.yaml not found — Nav2 localisation will fail."
 
-# ── 7. Banner ─────────────────────────────────────────────────────────────────
+# ── 7. Kill stale Gazebo processes from previous run ─────────────────────────
+# gzserver exit code 255 = port 11345 still held, or stale POSIX SHM / temp
+# files from a session that wasn't fully torn down.
+# Use SIGKILL (-9) so orphan gzserver can't ignore the signal.
+info "Cleaning up any stale Gazebo processes ..."
+pkill -9 -f gzserver 2>/dev/null || true
+pkill -9 -f gzclient 2>/dev/null || true
+
+# Release Gazebo master port (11345) if anything still holds it.
+if command -v fuser >/dev/null 2>&1; then
+    fuser -k 11345/tcp 2>/dev/null || true
+fi
+
+# Remove Gazebo temp / shared-memory files.
+rm -f /tmp/gazebo-*   2>/dev/null || true
+rm -f /tmp/.gazebo-*  2>/dev/null || true
+
+sleep 2   # give the kernel time to release the port and SHM segments
+
+# ── 9. Banner ─────────────────────────────────────────────────────────────────
 echo ""
 echo -e "${WHT}════════════════════════════════════════════════════════════════════════${RST}"
 echo -e "${WHT}  SEM-ROBOT Smart Energy Management — Full System Launch               ${RST}"
@@ -234,6 +260,6 @@ echo -e "${WHT}═════════════════════�
 echo -e "  Press ${RED}Ctrl+C${RST} to stop everything."
 echo ""
 
-# ── 8. Launch ─────────────────────────────────────────────────────────────────
+# ── 10. Launch ────────────────────────────────────────────────────────────────
 info "Launching ..."
 exec ros2 launch SEM_ROBOT simulation.launch.py use_sim_time:=true
