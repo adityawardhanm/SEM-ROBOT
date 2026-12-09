@@ -1,1 +1,0 @@
-/home/adx/SEM-ROBOT/launch/simulation.launch.py

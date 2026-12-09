@@ -1,13 +1,4 @@
 #!/usr/bin/env python3
-# bt_act.py
-# Act-leg of the behaviour tree.
-# Decide light state for the current waypoint based on occupancy:
-#   occupied + on  -> noop
-#   empty    + off -> noop
-#   occupied + off -> turn on
-#   empty    + on  -> turn off (energy saving)
-# github : adityawardhanm
-
 import py_trees
 import rclpy
 from rclpy.node import Node
@@ -59,12 +50,6 @@ class IsLightOff(py_trees.behaviour.Behaviour):
 
 
 class _SetLight(py_trees.behaviour.Behaviour):
-    """Update the simulated light state for current_waypoint and log it.
-
-    We also publish to /light/<wp> so other nodes (e.g. an RViz visualiser
-    or dashboard) can listen, but the source of truth is the blackboard.
-    """
-
     def __init__(self, name: str, node: Node, target: bool):
         super().__init__(name=name)
         self.node = node
@@ -82,8 +67,6 @@ class _SetLight(py_trees.behaviour.Behaviour):
 
     def update(self):
         wp = self.bb.current_waypoint
-        # blackboard.light_states is a shared dict - mutate then reassign so
-        # py_trees treats it as written.
         states = dict(self.bb.light_states)
         states[wp] = self.target
         self.bb.light_states = states

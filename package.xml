@@ -15,8 +15,7 @@
     <exec_depend>plansys2_msgs</exec_depend>
     <exec_depend>plansys2_executor</exec_depend>
     <exec_depend>lifecycle_msgs</exec_depend>
-    <exec_depend>python3-pytrees</exec_depend>   
-    <!-- fix the pytrees dependency if it doesnt work by replacing it with "python3-py-tree" -->
+    <exec_depend>python3-pytrees</exec_depend>
 
     <buildtool_depend>ament_cmake</buildtool_depend>
     <buildtool_depend>ament_cmake_python</buildtool_depend>

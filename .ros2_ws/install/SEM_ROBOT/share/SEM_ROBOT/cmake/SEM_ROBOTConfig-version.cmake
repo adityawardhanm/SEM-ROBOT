@@ -1,1 +1,0 @@
-/home/adx/SEM-ROBOT/.ros2_ws/build/SEM_ROBOT/ament_cmake_core/SEM_ROBOTConfig-version.cmake

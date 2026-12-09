@@ -1,20 +1,4 @@
 #!/usr/bin/env python3
-# energy_manager.py
-# Top-level controller for the SEM_ROBOT.
-#
-# Design note (from design.md): PlanSys2 Python ActionExecutorClient lifecycle
-# is unreliable, so we skip it entirely. This node:
-#   1. Sets up the PDDL problem via prb.ProblemSetup
-#   2. Calls /planner/get_plan and parses the action sequence
-#   3. Drives the BT directly: Navigate → Inspect → Act per waypoint
-#   4. Mirrors effects back into PlanSys2 problem expert after each visit
-#   5. After a full sweep, clears visited predicates and re-plans (continuous patrol)
-#
-# Terminal output: prints a coloured sweep summary table after each waypoint
-# and a full sweep report at the end.
-#
-# github : adityawardhanm
-
 import sys
 import time
 
@@ -23,41 +7,30 @@ from rclpy.node import Node
 
 import py_trees
 
-# plansys2 Humble API changes:
-#   RemoveProblemPredicate -> AffectNode  (/problem_expert/remove_problem_predicate)
-#   GetPlan.Request now requires domain + problem strings (fetch from experts first)
-from plansys2_msgs.srv import (
-    AffectNode,
-    GetDomain,
-    GetPlan,
-    GetProblem,
-)
+from plansys2_msgs.srv import AffectNode, GetDomain, GetPlan, GetProblem
 from plansys2_msgs.msg import Node as PNode, Param
 from std_msgs.msg import Float32
+from rclpy.qos import QoSProfile, DurabilityPolicy
 
 from prb import ProblemSetup, WAYPOINTS, CONNECTIONS
 from bt_navigate import build_navigate_subtree
 from bt_inspect import OccupancyCache, build_inspect_subtree
 from bt_act import build_act_subtree
 
-# ANSI
-_G   = '\033[92m'
-_R   = '\033[91m'
-_Y   = '\033[93m'
-_C   = '\033[96m'
-_W   = '\033[97m'
-_RST = '\033[0m'
-_B   = '\033[94m'
 
 TICK_HZ  = 5.0
 NAV_TIMEOUT = 180.0
+
+WATTS_NORMAL   = 60.0
+WATTS_HIGH     = 120.0
+WATTS_CRITICAL = 240.0
 
 
 class EnergyManager(Node):
     def __init__(self):
         super().__init__('energy_manager')
+        self.declare_parameter('start_waypoint', '')
 
-        # Problem setup node (creates its own ROS 2 node internally)
         self.problem = ProblemSetup()
 
         self._planner = self.create_client(GetPlan, '/planner/get_plan')
@@ -71,12 +44,10 @@ class EnergyManager(Node):
         self.get_logger().info('>>> Waiting for /planner/get_plan ...')
         self._planner.wait_for_service()
 
-        # Subscribe to energy cost published by occupancy_simulator
         self._energy_cost: float = 0.0
         self.create_subscription(Float32, '/energy_cost',
                                  lambda m: setattr(self, '_energy_cost', m.data), 10)
 
-        # Shared py_trees blackboard
         bb = py_trees.blackboard.Client(name='energy_manager')
         bb.register_key(key='current_waypoint', access=py_trees.common.Access.WRITE)
         bb.register_key(key='current_coords',   access=py_trees.common.Access.WRITE)
@@ -86,14 +57,30 @@ class EnergyManager(Node):
         bb.light_states = {wp: False for wp in WAYPOINTS}
         self.bb = bb
 
+        _latch = QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL)
+        self._watts_pubs = {
+            wp: self.create_publisher(Float32, f'/room_watts/{wp}', _latch)
+            for wp in WAYPOINTS
+        }
+
         self._occupancy_cache = OccupancyCache(self, list(WAYPOINTS.keys()))
         self._tree = self._build_tree()
 
-        # Per-sweep results accumulator
         self._sweep_log: list[dict] = []
         self._sweep_num: int = 0
 
-    # ---------------------------------------------------------------
+    def _publish_watts(self, critical_wp: str, high_wp: str):
+        for wp in WAYPOINTS:
+            if wp == critical_wp:
+                w = WATTS_CRITICAL
+            elif wp == high_wp:
+                w = WATTS_HIGH
+            else:
+                w = WATTS_NORMAL
+            msg = Float32()
+            msg.data = w
+            self._watts_pubs[wp].publish(msg)
+
     def _build_tree(self) -> py_trees.trees.BehaviourTree:
         root = py_trees.composites.Sequence(name='VisitWaypoint', memory=True)
         root.add_children([
@@ -105,9 +92,7 @@ class EnergyManager(Node):
         tree.setup(timeout=15.0)
         return tree
 
-    # ---------------------------------------------------------------  planning
     def _get_plan(self) -> list:
-        # Humble GetPlan requires explicit domain + problem PDDL strings.
         dom_fut = self._get_domain.call_async(GetDomain.Request())
         rclpy.spin_until_future_complete(self, dom_fut)
         dom_resp = dom_fut.result()
@@ -128,7 +113,7 @@ class EnergyManager(Node):
 
         self.get_logger().info(f'DOMAIN:\n{dom_resp.domain}')
         self.get_logger().info(f'PROBLEM:\n{prob_resp.problem}')
-        # Always log a brief problem summary to spot missing goal/instances
+
         prob_lines = prob_resp.problem.splitlines()
         has_goal   = any(':goal' in l for l in prob_lines)
         has_init   = any(':init' in l for l in prob_lines)
@@ -155,11 +140,6 @@ class EnergyManager(Node):
 
     @staticmethod
     def _extract_waypoint_order(plan_items) -> list[str]:
-        """Pull the waypoint from every visit_* action in plan order.
-
-        visit_* actions are now in-place: (visit_critical ?bot ?loc) — 3 tokens.
-        'move' actions are pure transit and are ignored here.
-        """
         order = []
         for item in plan_items:
             action = item.action.strip().strip('()')
@@ -172,7 +152,6 @@ class EnergyManager(Node):
                     order.append(tokens[2])
         return order
 
-    # --------------------------------------------------------------- problem sync
     def _remove_pred(self, predicate: str) -> None:
         if not self._remove_predicate.wait_for_service(timeout_sec=2.0):
             self.get_logger().warning(f'!!! remove_pred: service unavailable, skipping {predicate}')
@@ -211,7 +190,6 @@ class EnergyManager(Node):
         for wp in wp_names:
             self._remove_pred(f'(visited {wp})')
 
-    # ---------------------------------------------------------------  BT driving
     def _tick_until_done(self, timeout_s: float = NAV_TIMEOUT) -> bool:
         deadline = time.time() + timeout_s
         interval = 1.0 / TICK_HZ
@@ -251,17 +229,16 @@ class EnergyManager(Node):
         self._print_waypoint_result(result)
         return result
 
-    # ---------------------------------------------------------------  terminal output
     def _print_sweep_header(self, sweep_num: int, start_wp: str,
                             critical_wp: str, high_wp: str):
         sep = '═' * 78
         sys.stdout.write(
-            f'\n{_W}{sep}{_RST}\n'
-            f'{_C}  SWEEP #{sweep_num}   '
+            f'\n{sep}\n'
+            f'  SWEEP #{sweep_num}   '
             f'start={start_wp}   '
-            f'{_R}critical={critical_wp}{_C}   '
-            f'{_Y}high={high_wp}{_RST}\n'
-            f'{_W}{sep}{_RST}\n'
+            f'critical={critical_wp}   '
+            f'high={high_wp}\n'
+            f'{sep}\n'
             f'{"Waypoint":<28} {"Priority":<12} {"Occ":^5} '
             f'{"Light":^6} {"Action":<20} {"Time":>6}\n'
             f'{"─"*78}\n'
@@ -269,28 +246,22 @@ class EnergyManager(Node):
         sys.stdout.flush()
 
     def _print_waypoint_result(self, r: dict):
-        occ_s   = f'{_G}YES{_RST}' if r['occupied']  else f'{_B}NO {_RST}'
-        light_s = f'{_G}ON {_RST}' if r['light_on']  else f'{_B}OFF{_RST}'
-        ok_s    = f'{_G}OK{_RST}'  if r['ok']        else f'{_R}FAIL{_RST}'
+        occ_s   = 'YES' if r['occupied']  else 'NO '
+        light_s = 'ON ' if r['light_on']  else 'OFF'
+        ok_s    = 'OK'  if r['ok']        else 'FAIL'
 
         if r['occupied'] and r['light_on']:
-            action_s = f'{_G}light kept ON{_RST}'
+            action_s = 'light kept ON'
         elif not r['occupied'] and not r['light_on']:
-            action_s = f'{_B}light kept OFF{_RST}'
+            action_s = 'light kept OFF'
         elif r['occupied'] and not r['light_on']:
-            action_s = f'{_Y}turned light ON{_RST}'
+            action_s = 'turned light ON'
         else:
-            action_s = f'{_R}turned light OFF{_RST}'
-
-        pri_colour = {
-            'critical': _R,
-            'high':     _Y,
-            'normal':   _W,
-        }.get(r['priority'], _W)
+            action_s = 'turned light OFF'
 
         sys.stdout.write(
             f'{r["wp"]:<28} '
-            f'{pri_colour}{r["priority"]:<12}{_RST} '
+            f'{r["priority"]:<12} '
             f'{occ_s} '
             f'{light_s} '
             f'{action_s:<20}  '
@@ -308,13 +279,13 @@ class EnergyManager(Node):
 
         sys.stdout.write(
             f'\n{"─"*78}\n'
-            f'{_W}  Sweep complete.  '
+            f'  Sweep complete.  '
             f'Waypoints visited: {len(sweep_log)}   '
-            f'Failures: {_R if failures else _G}{failures}{_RST}   '
-            f'Lights corrected: {_G}{lights_fixed}{_RST}\n'
-            f'  Cumulative wasted energy: {_R}{total_energy:.4f} Wh{_RST}'
+            f'Failures: {failures}   '
+            f'Lights corrected: {lights_fixed}\n'
+            f'  Cumulative wasted energy: {total_energy:.4f} Wh'
             f'  ({total_energy/1000:.6f} kWh)\n'
-            f'{_W}{sep}{_RST}\n\n'
+            f'{sep}\n\n'
         )
         sys.stdout.flush()
 
@@ -323,15 +294,18 @@ class EnergyManager(Node):
         others = [w for w in wp_names if w not in (critical_wp, high_wp)]
         return [critical_wp, high_wp] + others
 
-    # ---------------------------------------------------------------  main loop
     def run(self):
         wp_names = list(WAYPOINTS.keys())
+        start_override = self.get_parameter('start_waypoint').get_parameter_value().string_value
         try:
             while rclpy.ok():
                 self._sweep_num += 1
                 self._sweep_log  = []
 
-                start_wp, critical_wp, high_wp = self.problem.setup()
+                start_wp, critical_wp, high_wp = self.problem.setup(
+                    start_wp=start_override or None)
+                start_override = ''
+                self._publish_watts(critical_wp, high_wp)
                 self._print_sweep_header(
                     self._sweep_num, start_wp, critical_wp, high_wp)
 
@@ -343,8 +317,7 @@ class EnergyManager(Node):
                         f'!!! Using fallback order: {" -> ".join(order)}')
                 self.get_logger().info(f'>>> Waypoint order: {" -> ".join(order)}')
 
-                sys.stdout.write(
-                    f'{_C}  Plan order: {" → ".join(order)}{_RST}\n\n')
+                sys.stdout.write(f'  Plan order: {" → ".join(order)}\n\n')
                 sys.stdout.flush()
 
                 for wp in order:

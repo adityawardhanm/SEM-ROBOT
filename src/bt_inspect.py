@@ -1,19 +1,10 @@
 #!/usr/bin/env python3
-# bt_inspect.py
-# Inspect-leg of the behaviour tree.
-# On arrival at a waypoint, read the latest occupancy value from the per-room
-# topic published by occupancy_simulator and the current light state from the
-# blackboard. Updates the blackboard so the Act leg can decide what to do.
-# github : adityawardhanm
-
 import py_trees
 import rclpy
 from rclpy.node import Node
 from std_msgs.msg import Bool
 
 
-# Per-room latched occupancy cache. occupancy_simulator publishes /occupancy/<wp>
-# and we keep one subscription per waypoint so reads are instantaneous.
 class OccupancyCache:
     def __init__(self, node: Node, waypoints):
         self.node = node
@@ -32,8 +23,6 @@ class OccupancyCache:
 
 
 class ReadOccupancy(py_trees.behaviour.Behaviour):
-    """Read latest occupancy for current_waypoint from the cache onto the blackboard."""
-
     def __init__(self, name: str, node: Node, cache: OccupancyCache):
         super().__init__(name=name)
         self.node = node
@@ -51,12 +40,6 @@ class ReadOccupancy(py_trees.behaviour.Behaviour):
 
 
 class ReadLightState(py_trees.behaviour.Behaviour):
-    """Read the simulated light state for current_waypoint from blackboard storage.
-
-    Light state is robot-local and persisted across visits in a dict on the
-    blackboard so we can detect lights-left-on between sweeps.
-    """
-
     def __init__(self, name: str, node: Node):
         super().__init__(name=name)
         self.node = node

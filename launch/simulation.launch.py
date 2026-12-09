@@ -1,21 +1,9 @@
 #!/usr/bin/env python3
-# simulation.launch.py
-# Single ROS 2 launch file for the complete SEM_ROBOT demo.
-#
-# Start order (timed to avoid race conditions):
-#   t=0   Gazebo  — TurtleBot3 house world + robot model
-#   t=0   Nav2    — AMCL localisation + costmaps + DWB controller
-#   t=0   RViz2   — map / laser / path / robot-model visualisation
-#   t=5   PlanSys2 — PDDL domain loaded, planner + problem expert up
-#   t=5   occupancy_simulator — /occupancy/<wp> + /energy_cost topics
-#   t=15  energy_manager — reads plan, drives BT, prints dashboard
-#
-# Run via:   ros2 launch SEM_ROBOT simulation.launch.py
-# Or use:    bash run.sh        (handles sourcing + colcon build first)
-#
-# github : adityawardhanm
-
 import os
+import random
+import tempfile
+
+import yaml
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
@@ -30,6 +18,15 @@ from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
 
+_WAYPOINTS = {
+    'top_left_room':       (5.396,  1.829),
+    'top_right_room':      (5.896, -2.571),
+    'center_room':         (-2.904,  3.029),
+    'center_storage_room': (1.596,   2.929),
+    'bottom_left_room':    (-6.904,  3.929),
+    'bottom_right_room':   (-5.804, -1.271),
+}
+
 
 def generate_launch_description():
     pkg_share  = get_package_share_directory('SEM_ROBOT')
@@ -38,26 +35,36 @@ def generate_launch_description():
     map_yaml    = os.path.join(pkg_share, 'Maps', 'house_explored.yaml')
     rviz_cfg    = os.path.join(pkg_share, 'config', 'sem_robot.rviz')
 
+    start_name = random.choice(list(_WAYPOINTS.keys()))
+    start_x, start_y = _WAYPOINTS[start_name]
+    print(f'[SEM_ROBOT] Random start waypoint: {start_name}  ({start_x}, {start_y})')
+
+    with open(nav2_params, 'r') as f:
+        params_data = yaml.safe_load(f)
+    params_data['amcl']['ros__parameters']['initial_pose.x'] = float(start_x)
+    params_data['amcl']['ros__parameters']['initial_pose.y'] = float(start_y)
+    _tmp = tempfile.NamedTemporaryFile(mode='w', suffix='.yaml', delete=False)
+    yaml.dump(params_data, _tmp)
+    _tmp.flush()
+    nav2_params_runtime = _tmp.name
+
     use_sim_time = LaunchConfiguration('use_sim_time', default='true')
 
-    # ---------------------------------------------------------------- args
     declare_sim_time = DeclareLaunchArgument(
         'use_sim_time', default_value='true',
         description='Use Gazebo simulation clock')
 
-    # ---------------------------------------------------------------- Gazebo
     tb3_gazebo = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(os.path.join(
             get_package_share_directory('turtlebot3_gazebo'),
             'launch', 'turtlebot3_house.launch.py')),
         launch_arguments={
             'use_sim_time': use_sim_time,
-            'x_pose': '-2.587',
-            'y_pose':  '3.259',
+            'x_pose': str(start_x),
+            'y_pose': str(start_y),
         }.items(),
     )
 
-    # ---------------------------------------------------------------- Nav2
     nav2_bringup = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(os.path.join(
             get_package_share_directory('nav2_bringup'),
@@ -65,12 +72,10 @@ def generate_launch_description():
         launch_arguments={
             'use_sim_time': use_sim_time,
             'map':          map_yaml,
-            'params_file':  nav2_params,
+            'params_file':  nav2_params_runtime,
         }.items(),
     )
 
-    # ---------------------------------------------------------------- RViz2
-    # Falls back gracefully if the .rviz config is missing (uses Nav2 default).
     rviz_config = rviz_cfg if os.path.exists(rviz_cfg) else os.path.join(
         get_package_share_directory('nav2_bringup'),
         'rviz', 'nav2_default_view.rviz')
@@ -81,10 +86,9 @@ def generate_launch_description():
         name='rviz2',
         arguments=['-d', rviz_config],
         parameters=[{'use_sim_time': use_sim_time}],
-        output='log',   # suppress RViz spam from main terminal
+        output='log',
     )
 
-    # ---------------------------------------------------------------- PlanSys2
     plansys2 = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(os.path.join(
             get_package_share_directory('plansys2_bringup'),
@@ -92,7 +96,6 @@ def generate_launch_description():
         launch_arguments={'model_file': pddl_domain}.items(),
     )
 
-    # ---------------------------------------------------------------- Our nodes
     occupancy_simulator = Node(
         package='SEM_ROBOT',
         executable='occupancy_simulator.py',
@@ -106,26 +109,23 @@ def generate_launch_description():
         executable='energy_manager.py',
         name='energy_manager',
         output='screen',
-        parameters=[{'use_sim_time': use_sim_time}],
+        parameters=[{
+            'use_sim_time': use_sim_time,
+            'start_waypoint': start_name,
+        }],
     )
 
     return LaunchDescription([
         declare_sim_time,
-
-        # t = 0 s
         LogInfo(msg='[SEM_ROBOT] Starting Gazebo + Nav2 + RViz2 ...'),
         tb3_gazebo,
         nav2_bringup,
         rviz,
-
-        # t = 5 s  — Gazebo/Nav2 topics are up, safe to start PlanSys2 + sim
         TimerAction(period=5.0, actions=[
             LogInfo(msg='[SEM_ROBOT] Starting PlanSys2 + occupancy simulator ...'),
             plansys2,
             occupancy_simulator,
         ]),
-
-        # t = 15 s — PlanSys2 services confirmed up, energy_manager can plan
         TimerAction(period=15.0, actions=[
             LogInfo(msg='[SEM_ROBOT] Starting energy_manager ...'),
             energy_manager,

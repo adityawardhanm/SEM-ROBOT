@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-# bt_navigate.py
-# Navigate-leg of the behaviour tree.
-# Sends a NavigateToPose goal to Nav2 for the current waypoint coords on
-# the blackboard and waits for the result.
-# github : adityawardhanm
-
 import math
 
 import py_trees
@@ -15,8 +9,6 @@ from nav2_msgs.action import NavigateToPose
 
 
 class NavigateToPoseBT(py_trees.behaviour.Behaviour):
-    """Send the robot to (x, y) read from the blackboard via Nav2."""
-
     def __init__(self, name: str, node: rclpy.node.Node):
         super().__init__(name=name)
         self.node = node
@@ -32,7 +24,6 @@ class NavigateToPoseBT(py_trees.behaviour.Behaviour):
         self._sent = False
 
     def initialise(self) -> None:
-        # New tick cycle for this leg - reset state.
         self._goal_future = None
         self._result_future = None
         self._goal_handle = None
@@ -46,7 +37,6 @@ class NavigateToPoseBT(py_trees.behaviour.Behaviour):
         pose.pose.position.x = float(x)
         pose.pose.position.y = float(y)
         pose.pose.position.z = 0.0
-        # Identity orientation - Nav2 will plan to (x, y) with yaw 0.
         pose.pose.orientation.w = 1.0
 
         goal = NavigateToPose.Goal()
@@ -82,7 +72,6 @@ class NavigateToPoseBT(py_trees.behaviour.Behaviour):
         if result_wrapper is None:
             return py_trees.common.Status.FAILURE
 
-        # status 4 == SUCCEEDED in action_msgs.GoalStatus
         if result_wrapper.status == 4:
             self.node.get_logger().info(f'Arrived at {self.bb.current_waypoint}')
             return py_trees.common.Status.SUCCESS
@@ -91,7 +80,6 @@ class NavigateToPoseBT(py_trees.behaviour.Behaviour):
         return py_trees.common.Status.FAILURE
 
     def terminate(self, new_status: py_trees.common.Status) -> None:
-        # Cancel any in-flight goal if we stop mid-flight (e.g. tree reset).
         if new_status == py_trees.common.Status.INVALID and self._goal_handle is not None:
             try:
                 self._goal_handle.cancel_goal_async()
@@ -100,5 +88,4 @@ class NavigateToPoseBT(py_trees.behaviour.Behaviour):
 
 
 def build_navigate_subtree(node: rclpy.node.Node) -> py_trees.behaviour.Behaviour:
-    """Single-behaviour subtree wrapper - returned so the parent BT can plug it in."""
     return NavigateToPoseBT(name='Navigate', node=node)
